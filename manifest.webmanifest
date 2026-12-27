@@ -1,0 +1,19 @@
+{
+  "name": "FrameMind · Minute-1 Live Visual Companion",
+  "short_name": "FrameMind M1",
+  "description": "Live visual YouTube companion in Moroccan Darija (0:00–1:00 validation slice).",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090D16",
+  "theme_color": "#090D16",
+  "dir": "rtl",
+  "lang": "ar-MA",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
