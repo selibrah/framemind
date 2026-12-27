@@ -1,0 +1,18 @@
+{
+  "schema_version": "2.0.0",
+  "default_video_id": "D_Np8NOkkXA",
+  "videos": [
+    {
+      "id": "D_Np8NOkkXA",
+      "title": "How to Get So Rich in 2027 That It Feels ILLEGAL",
+      "channel": "Alex Hormozi",
+      "duration_sec": 1455,
+      "slice_label": "0:00–24:15",
+      "beat_count": 15,
+      "spec_path": "./videos/D_Np8NOkkXA/spec.json",
+      "thumbnail_path": "./scenes/scene_1_weekend_vs_engine.jpg",
+      "language": "ar-MA",
+      "compiled_at_utc": "2026-12-27T13:31:21Z"
+    }
+  ]
+}

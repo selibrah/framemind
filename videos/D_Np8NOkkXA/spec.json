@@ -1,0 +1,914 @@
+{
+  "schema_version": "2.0.0",
+  "slice": "full",
+  "video": {
+    "id": "D_Np8NOkkXA",
+    "url": "https://www.youtube.com/watch?v=D_Np8NOkkXA",
+    "title": "How to Get So Rich in 2027 That It Feels ILLEGAL",
+    "channel": "Alex Hormozi",
+    "duration_sec": 1455,
+    "playable_in_embed": true,
+    "slice_start_sec": 0,
+    "slice_end_sec": 1455,
+    "chapter_title": "Build a permanent revenue"
+  },
+  "ux_contract": {
+    "layout": "5A-DESKTOP-RESP",
+    "quiz_flow": "6A-INLINE-QUIZ",
+    "auto_pause_optional_toggle": true,
+    "auth": "4A-IFRAME-NOLOGIN",
+    "storage_key": "framemind_m1_D_Np8NOkkXA_v1",
+    "sync_target_ms": 120,
+    "max_allowed_drift_ms": 300,
+    "language": "ar-MA",
+    "dir": "rtl",
+    "theme": "Glacial Pulp Neo-Brutalist (#090D16 obsidian, #00F0FF electric cyan, #FFD546 pulp gold, #F43F5E rose crimson, #22C55E emerald, 2px hard ink borders, 4px 4px 0 shadows, Ben-Day halftone)"
+  },
+  "beats": [
+    {
+      "id": "beat_1",
+      "index": 1,
+      "start_sec": 0.0,
+      "end_sec": 14.5,
+      "label_darija": "الضربة الواحدة مقابل الماكينة السنوية",
+      "kicker_en": "HOOK · $106M WEEKEND VS $250M/YR",
+      "accent": "#00F0FF",
+      "scene_image_file": "./scenes/scene_1_weekend_vs_engine.jpg",
+      "scene_svg_fallback_id": "weekend_vs_engine",
+      "scene_caption_darija": "ضربة ويكاند وحدة ($106M) كتبقى صغيرة قدام ماكينة كتدور كل عام ($250M/عام).",
+      "key_metric": {
+        "left_val": "$106M",
+        "left_label": "ويكاند واحد (Guinness)",
+        "right_val": "$250M/yr",
+        "right_label": "ماكينة ACQ السنوية"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 0.6,
+          "tag": "0:01",
+          "text_darija": "هرموزي دار $106M فويكاند واحد وكسر رقم قياسي عالمي فـ Guinness."
+        },
+        {
+          "reveal_sec": 4.2,
+          "tag": "0:04",
+          "text_darija": "الصدمة: هاد المبيعات الخيالية ما زال أقل من $250M/عام اللي كتدخلها شركته القابضة ACQ."
+        },
+        {
+          "reveal_sec": 10.5,
+          "tag": "0:11",
+          "text_darija": "القاعدة: ضربة حظ ولا Launch ضخم زوين، ولكن الماكينة المستمرة هي اللي كتغلب ديما."
+        }
+      ],
+      "quiz": {
+        "id": "q1_machine_vs_spike",
+        "prompt_darija": "علاش هرموزي قارن $106M فويكاند واحد بـ $250M/عام ديال ACQ؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "باش يثبت بلي الـ Launch السريع كيربح أكثر من الشركات المستقرة",
+            "correct": false
+          },
+          {
+            "id": "b",
+            "text_darija": "باش يوري بلي حتى أكبر ضربة واحدة كتبقى أصغر من ماكينة دخل سنوي مستمر",
+            "correct": true
+          },
+          {
+            "id": "c",
+            "text_darija": "حيت رقم Guinness كان فيه خطأ فالحساب",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "بالضبط! الثروة ما كتتبناش بشحال ضربتي مرة وحدة، كتتبنى بشحال كيدخل أوتوماتيكياً كل عام."
+      },
+      "ink_image_file": "./ink/ink_beat_1_engine.jpg",
+      "chapter_title_darija": "المقدمة: الدقيقة الذهبية"
+    },
+    {
+      "id": "beat_2",
+      "index": 2,
+      "start_sec": 14.5,
+      "end_sec": 30.0,
+      "label_darija": "المستوى 1: ابني PRV (مركبة دخل دائم)",
+      "kicker_en": "LEVEL 1 · PERMANENT REVENUE VEHICLE",
+      "accent": "#FFD546",
+      "scene_image_file": "./scenes/scene_2_prv_foundation.jpg",
+      "scene_svg_fallback_id": "prv_foundation",
+      "scene_caption_darija": "الـ PRV هي أصعب حجر ساس ولكن عليها كيتبنى الهرم كامل ديال الثروة.",
+      "key_metric": {
+        "left_val": "3 Parts",
+        "left_label": "خطة منظمة قانونياً",
+        "right_val": "PRV",
+        "right_label": "Permanent Revenue Vehicle"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 15.0,
+          "tag": "0:15",
+          "text_darija": "كاين مسار من 3 مراحل لصناعة الفلوس، فعال لدرجة الحكومة دايرة ليه قوانين وتنظيم."
+        },
+        {
+          "reveal_sec": 20.5,
+          "tag": "0:21",
+          "text_darija": "Level 1 = تبني PRV (Permanent Revenue Vehicle): بيزنيس كيدخل دخل دائم وما كيوقفش."
+        },
+        {
+          "reveal_sec": 26.0,
+          "tag": "0:26",
+          "text_darija": "هاد الخطوة هي الأصعب ولكن الأهم فالرحلة كاملة — بلا PRV، المستويات الجاية ما خدامينش."
+        }
+      ],
+      "quiz": {
+        "id": "q2_prv_role",
+        "prompt_darija": "شنو هو الدور الحقيقي ديال الـ PRV فـ المستوى 1 حسب الشرح؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "أصعب ولكن أهم ساس: مصدر دخل مستمر كيتبنى عليه باقي مسار الثروة",
+            "correct": true
+          },
+          {
+            "id": "b",
+            "text_darija": "حيلة سريعة وساهلة باش تجمع فلوس بلا منتج حقيقي",
+            "correct": false
+          },
+          {
+            "id": "c",
+            "text_darija": "قرض بنكي كتبدأ بيه فالأسبوع الأول",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "نادي! الـ PRV هي أصعب مرحلة ولكن هي اللي كتعطيك محرك دائم قبل ما تكبّر اللعبة."
+      },
+      "ink_image_file": "./ink/ink_beat_2_prv.jpg",
+      "chapter_title_darija": "المقدمة: الدقيقة الذهبية"
+    },
+    {
+      "id": "beat_3",
+      "index": 3,
+      "start_sec": 30.0,
+      "end_sec": 41.5,
+      "label_darija": "أكبر كذبة صدّقها 10 سنين فالبزنيس",
+      "kicker_en": "THE 10-YEAR LIE · RETENTION > ACQUISITION",
+      "accent": "#F43F5E",
+      "scene_image_file": "./scenes/scene_3_leaky_bucket_vs_vault.jpg",
+      "scene_svg_fallback_id": "leaky_bucket_vs_vault",
+      "scene_caption_darija": "كثرة الكليان الجدد فسطل مثقوب كتضيع الجهد — السر هو الكليان ما يمشيش.",
+      "key_metric": {
+        "left_val": "10 yrs",
+        "left_label": "وهم «جيب كليان جداد»",
+        "right_val": "0% Churn",
+        "right_label": "الهدف: ما يمشيوش أبداً"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 30.2,
+          "tag": "0:30",
+          "text_darija": "10 سنين اللولة فالبزنيس، هرموزي كان مصدّق أكبر كذبة كيطيح فيها كل مقاول."
+        },
+        {
+          "reveal_sec": 34.5,
+          "tag": "0:35",
+          "text_darija": "الكذبة: باش تدخل فلوس أكثر، خاصك تجيب كليان جداد أكثر (Acquisition)."
+        },
+        {
+          "reveal_sec": 37.2,
+          "tag": "0:37",
+          "text_darija": "الحقيقة الصادمة: الفلوس الكبيرة كاينة فتخلي الكليان الحاليين ما يمشيوش أبداً (Retention)."
+        }
+      ],
+      "quiz": {
+        "id": "q3_ten_year_lie",
+        "prompt_darija": "مقاول كايقول «المشروع واقف، خاصني نضاعف ميزانية الإشهار باش نجيب كليان جداد» — شنو الخطر هنا؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "الإشهار ما بقاش خدام فـ 2027 نهائياً",
+            "correct": false
+          },
+          {
+            "id": "b",
+            "text_darija": "طاح فنفس كذبة 10 سنين: كيكب كليان جداد فبزنيس كيهربو منو الكليان من اللور",
+            "correct": true
+          },
+          {
+            "id": "c",
+            "text_darija": "خاصو ينقص الثمن للنص باش يربح",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "10/10! قبل ما تزيد الصبيب ديال الإشهار، سد الثقبة اللورانية باش الكليان يبقاو معاك."
+      },
+      "ink_image_file": "./ink/ink_beat_3_retention.jpg",
+      "chapter_title_darija": "المقدمة: الدقيقة الذهبية"
+    },
+    {
+      "id": "beat_4",
+      "index": 4,
+      "start_sec": 41.5,
+      "end_sec": 60.0,
+      "label_darija": "مصيدة $30M/عام: كتبيع 100 وكيخرجو 100",
+      "kicker_en": "THE TREADMILL · +100 IN / -100 OUT = 0 GROWTH",
+      "accent": "#22C55E",
+      "scene_image_file": "./scenes/scene_4_treadmill_100_in_out.jpg",
+      "scene_svg_fallback_id": "treadmill_100_in_out",
+      "scene_caption_darija": "+100 كليان داخل و -100 خارج كل شهر = كتجري بأقصى سرعة واقف فبلاصتك.",
+      "key_metric": {
+        "left_val": "+100 / -100",
+        "left_label": "داخلين وخارجين كل شهر",
+        "right_val": "$30M Stuck",
+        "right_label": "سقف بلا نمو صافي"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 42.6,
+          "tag": "0:43",
+          "text_darija": "فمؤتمر بزنيس كان واصل $30M/عام فالعشرينات ديالو... ولكن مبلوكي ما عارفش كيفاش يكبر."
+        },
+        {
+          "reveal_sec": 49.7,
+          "tag": "0:50",
+          "text_darija": "كان مجبور يبيع 100 وحدة كل شهر غير باش يعوض 100 وحدة كتخرج من اللور (Graduating/Churn)."
+        },
+        {
+          "reveal_sec": 56.4,
+          "tag": "0:57",
+          "text_darija": "هنا قرر يقلب على أكبر بزنيس فالقاعة ويسولو باش يفهم كيفاش كسرو هاد الطاحونة."
+        }
+      ],
+      "quiz": {
+        "id": "q4_treadmill_math",
+        "prompt_darija": "إلى بعتي 100 اشتراك جديد كل شهر و 100 كليان كيساليو وكيمشيو نفس الشهر، شنو واقع للشركة؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "الشركة كتكبر بـ 100% كل شهر",
+            "correct": false
+          },
+          {
+            "id": "b",
+            "text_darija": "نمو صافي = 0% — المبيعات غير كتغطي النزيف وكتخليك واحل فنفس السقف",
+            "correct": true
+          },
+          {
+            "id": "c",
+            "text_darija": "المشكل هو الثمن غالي بزاف",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "بالضبط! +100 و -100 كتساوي صفر نمو — هادشي علاش هرموزي مشى يسول أكبر بزنيس فالمؤتمر!"
+      },
+      "ink_image_file": "./ink/ink_beat_4_bucket.jpg",
+      "chapter_title_darija": "المقدمة: الدقيقة الذهبية"
+    },
+    {
+      "id": "beat_5",
+      "index": 5,
+      "start_sec": 60.0,
+      "end_sec": 193.3,
+      "label_darija": "5% سنوياً ماشي شهرياً: فرق 10x فالـ Churn",
+      "kicker_en": "LEVEL 1 · 5% ANNUAL VS 5% MONTHLY CHURN",
+      "accent": "#00F0FF",
+      "chapter_title_darija": "الفصل 1: ابني ماكينة دخل دائم (PRV)",
+      "scene_image_file": "./videos/D_Np8NOkkXA/scenes/scene_beat_05.jpg",
+      "scene_svg_fallback_id": "generic_comparison",
+      "scene_caption_darija": "5% Churn فالعام كتخليك تكبر بسهولة؛ 5% Churn فالشهر كتساوي فرق 10x فالهروب وكتقتل النمو.",
+      "key_metric": {
+        "left_val": "5%/mo",
+        "left_label": "نزيف كليان يوقف النمو",
+        "right_val": "5%/yr",
+        "right_label": "فرق 10x · ماكينة صحية"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 66.0,
+          "tag": "1:06",
+          "text_darija": "هرموزي مشى عند أكبر بزنيس فالقاعة وسولو: شحال الـ Churn عندك؟ قالو: تقريباً 5%."
+        },
+        {
+          "reveal_sec": 115.0,
+          "tag": "1:55",
+          "text_darija": "الصدمة: ماشي 5% فالشهر — 5% فالعام كامل! يعني فرق 10x فالقدرة على التراكم."
+        },
+        {
+          "reveal_sec": 168.0,
+          "tag": "2:48",
+          "text_darija": "الدرس: قلب على قطاعات الـ Churn فيها هابط أصلاً من طبيعتها، قبل ما تكبّر الإشهار."
+        }
+      ],
+      "quiz": {
+        "id": "q5_annual_vs_monthly_churn",
+        "prompt_darija": "علاش هرموزي تصدم ملي سمع «5% Churn» عند أكبر بزنيس فالمؤتمر؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "حيت 5% فالشهر كتكون مزيانة بزاف ولكن 5% فالعام خايبة",
+            "correct": false
+          },
+          {
+            "id": "b",
+            "text_darija": "حيت كان كيسحابليه 5% شهرياً وطلعت 5% سنوياً — فرق 10x يخلي النمو أسهل بكتير",
+            "correct": true
+          },
+          {
+            "id": "c",
+            "text_darija": "حيت الشركة كانت كتبيع منتج مجاني بلا كليان",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "تماماً! 5% شهرياً كتخوي الشركة بسرعة؛ أما 5% سنوياً كتحافظ على أغلب الكليان وكتخلق تراكم قوي."
+      },
+      "ink_image_file": "./videos/D_Np8NOkkXA/ink/ink_beat_05.jpg"
+    },
+    {
+      "id": "beat_6",
+      "index": 6,
+      "start_sec": 193.3,
+      "end_sec": 309.0,
+      "label_darija": "شركة A مقابل B: علاش الكليان القديم كيربح",
+      "kicker_en": "LEVEL 1 · COMPANY A VS B COMPOUNDING",
+      "accent": "#FFD546",
+      "chapter_title_darija": "الفصل 1: ابني ماكينة دخل دائم (PRV)",
+      "scene_image_file": "./videos/D_Np8NOkkXA/scenes/scene_beat_06.jpg",
+      "scene_svg_fallback_id": "generic_funnel",
+      "scene_caption_darija": "إلى خسرتي كليان العام الأول، خاصك كل عام تبيع أكثر غير باش ما تطيحش — بحال عيشة «من بيع لبيع».",
+      "key_metric": {
+        "left_val": "100→200→400",
+        "left_label": "طاحونة البيع من الصفر",
+        "right_val": "$100M/yr",
+        "right_label": "صعيب تبقى غير على الجديد"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 200.0,
+          "tag": "3:20",
+          "text_darija": "شركة A باعت 100 فالعام 1 و200 فالعام 2 ولكن خسرت 100% من كليان العام الأول."
+        },
+        {
+          "reveal_sec": 248.0,
+          "tag": "4:08",
+          "text_darija": "فالسنة الجاية خاصك تخرج «أرنب من القبعة» وتبيع 400 وحدة غير باش تدير نمو 33%."
+        },
+        {
+          "reveal_sec": 292.0,
+          "tag": "4:52",
+          "text_darija": "السر ديال PRV: تاخد فلوس من كليان بعتي ليه هادي 3 سنين، وما تعيشش محبوس من شهر لشهر."
+        }
+      ],
+      "quiz": {
+        "id": "q6_company_a_vs_b",
+        "prompt_darija": "شنو العيب القاتل فـ Company A اللي كتخسر 100% من كليان العام اللي فات؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "خاصها تضاعف المبيعات الجديدة كل عام غير باش تحافظ على نمو صغير ومجهود خيالي",
+            "correct": true
+          },
+          {
+            "id": "b",
+            "text_darija": "ما كتقدرش دير إشهار نهائياً فالشبكات الاجتماعية",
+            "correct": false
+          },
+          {
+            "id": "c",
+            "text_darija": "كتجمع بزاف ديال الكليان القدام لدرجة ما كيبقاش فين تسكنهم",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "10/10! ملي الكليان القدام كيرجعو، كتكبر على أكتاف مبيعات 3 سنين قبل، وماشي من الصفر كل يناير."
+      },
+      "ink_image_file": "./videos/D_Np8NOkkXA/ink/ink_beat_06.jpg"
+    },
+    {
+      "id": "beat_7",
+      "index": 7,
+      "start_sec": 309.0,
+      "end_sec": 394.4,
+      "label_darija": "المستوى 2: معادلة الثروة CAC → ARR → EV",
+      "kicker_en": "LEVEL 2 · THE WEALTH EQUATION",
+      "accent": "#F43F5E",
+      "chapter_title_darija": "الفصل 2: معادلة الثروة (CAC → EV)",
+      "scene_image_file": "./videos/D_Np8NOkkXA/scenes/scene_beat_07.jpg",
+      "scene_svg_fallback_id": "generic_system",
+      "scene_caption_darija": "الشركات العادية كتحسب LTV:CAC، ولكن المليارات كتتصنع بمعادلة CAC → ARR → Enterprise Value.",
+      "key_metric": {
+        "left_val": "$100 CAC",
+        "left_label": "تكلفة جلب كليان واحد",
+        "right_val": "$300 ARR",
+        "right_label": "دخل سنوي متكرر"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 315.0,
+          "tag": "5:15",
+          "text_darija": "من بعد Level 1 (PRV)، Level 2 هو المحرك الثاني: معادلة الثروة (CAC → ARR → EV)."
+        },
+        {
+          "reveal_sec": 350.0,
+          "tag": "5:50",
+          "text_darija": "البيزنيس العادي كيشوف شحال خسر يجيب كليان وشحال ربح منو (LTV:CAC)."
+        },
+        {
+          "reveal_sec": 382.0,
+          "tag": "6:22",
+          "text_darija": "مثال بسيط: كتحط $100 CAC، وكتجيبلك $300 ARR (دخل سنوي متكرر كل عام)."
+        }
+      ],
+      "quiz": {
+        "id": "q7_wealth_equation",
+        "prompt_darija": "شنو الفرق بين معادلة البزنيس العادي ومعادلة الثروة الكبرى عند هرموزي؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "البزنيس العادي كيقارن LTV:CAC، ومعادلة الثروة كتزيد المتغير الكبير: EV (قيمة الشركة)",
+            "correct": true
+          },
+          {
+            "id": "b",
+            "text_darija": "معادلة الثروة كتنسى تكلفة الإشهار CAC وتبني غير على الحظ",
+            "correct": false
+          },
+          {
+            "id": "c",
+            "text_darija": "معادلة الثروة كتخدم غير للشركات اللي عندها محل في الشارع",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "بالضبط! $100 كتحول لـ $300 ARR، وملي كتضرب فمضاعف EV كتحول لقيمة رأسمال ضخمة."
+      },
+      "ink_image_file": "./videos/D_Np8NOkkXA/ink/ink_beat_07.jpg"
+    },
+    {
+      "id": "beat_8",
+      "index": 8,
+      "start_sec": 394.4,
+      "end_sec": 538.0,
+      "label_darija": "قوة الـ Multiple: من $90 ربح لـ $3,000 قيمة",
+      "kicker_en": "LEVEL 2 · ENTERPRISE MULTIPLE ARBITRAGE",
+      "accent": "#22C55E",
+      "chapter_title_darija": "الفصل 2: معادلة الثروة (CAC → EV)",
+      "scene_image_file": "./videos/D_Np8NOkkXA/scenes/scene_beat_08.jpg",
+      "scene_svg_fallback_id": "generic_metric",
+      "scene_caption_darija": "نفس $300 ARR فـ E-commerce كتسوى 2x–3x؛ ولكن فماكينة PRV بمضاعف 10x كتولي $3,000 EV.",
+      "key_metric": {
+        "left_val": "$90 EBITDA",
+        "left_label": "ربح صافي من $100 CAC",
+        "right_val": "2x–3x vs 10x",
+        "right_label": "فرق المضاعف فالتقييم"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 400.0,
+          "tag": "6:40",
+          "text_darija": "من $100 CAC و$300 ARR، كتبقى لك $90 EBITDA (ربح صافي بسيط للتوضيح)."
+        },
+        {
+          "reveal_sec": 438.0,
+          "tag": "7:18",
+          "text_darija": "الـ EV (Enterprise Value) = مضاعف التقييم: التجارة العادية غالباً 2x–3x فقط."
+        },
+        {
+          "reveal_sec": 488.0,
+          "tag": "8:08",
+          "text_darija": "ولكن بمضاعف أكبر (مثل 10x على $300 ARR)، نفس الكليان كيعطيك $3,000 فقيمة الشركة."
+        }
+      ],
+      "quiz": {
+        "id": "q8_enterprise_multiple",
+        "prompt_darija": "علاش هرموزي ركز على الـ EV Multiple قدّام الربح السنوي EBITDA؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "حيت نفس الدخل المتكرر كيتقيم بـ 2x–3x فقط إلى ما كانش متماسك، وبـ 10x إلى كان PRV قوي",
+            "correct": true
+          },
+          {
+            "id": "b",
+            "text_darija": "حيت الضرائب كتمنع الشركات من حساب الربح الصافي",
+            "correct": false
+          },
+          {
+            "id": "c",
+            "text_darija": "حيت E-commerce ديما عندو مضاعف 30x أعلى من السوفتوير",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "نادي! الـ Multiple هو المكبّر السري: ملي كترفع جودة الإيراد، السوق كيخلصلك أضعاف أكثر."
+      },
+      "ink_image_file": "./videos/D_Np8NOkkXA/ink/ink_beat_08.jpg"
+    },
+    {
+      "id": "beat_9",
+      "index": 9,
+      "start_sec": 538.0,
+      "end_sec": 692.2,
+      "label_darija": "المستوى 3A: كيفاش VC كيسرّع CAC → EV",
+      "kicker_en": "LEVEL 3A · VENTURE CAPITAL ROUND 1",
+      "accent": "#A855F7",
+      "chapter_title_darija": "الفصل 3: التكبير برأسمال المستثمرين (VC)",
+      "scene_image_file": "./videos/D_Np8NOkkXA/scenes/scene_beat_09.jpg",
+      "scene_svg_fallback_id": "generic_timeline",
+      "scene_caption_darija": "ملي كتبيع 10% على تقييم $10M وكتدخل $1M كاش للـ CAC بمضاعف 30:1، القيمة كتنقز من $10M لـ $30M.",
+      "key_metric": {
+        "left_val": "$1M @ $10M",
+        "left_label": "جولة 1: كتبيع 10%",
+        "right_val": "30:1 EV",
+        "right_label": "CAC كيتحول لـ صافي ثروة"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 548.0,
+          "tag": "9:08",
+          "text_darija": "اللعبة كتنتاقل من LTV:CAC لـ CAC:EV — يعني كاش كيدخل للإشهار كيخرج صافي ثروة معفى من الضريبة (ورقياً)."
+        },
+        {
+          "reveal_sec": 608.0,
+          "tag": "10:08",
+          "text_darija": "Round 1: كتدخل مستثمر يحط $1M مقابل 10% على تقييم $10M باش تمول الإشهار بلا ما تسنى الأرباح."
+        },
+        {
+          "reveal_sec": 668.0,
+          "tag": "11:08",
+          "text_darija": "من بعد ما الكاش دار المفعول، التقييم وصل $30M — دابا تقدر تعاود نفس الحركة!"
+        }
+      ],
+      "quiz": {
+        "id": "q9_vc_round1",
+        "prompt_darija": "شنو الهدف الحقيقي من بيع 10% بـ $1M فـ Round 1 حسب معادلة هرموزي؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "تأخذ المليون كراتب شخصي وتخرج تسافر قبل ما تكبر الشركة",
+            "correct": false
+          },
+          {
+            "id": "b",
+            "text_darija": "تحط $1M فـ CAC مضمونة باش تخلق مضاعف 30:1 يرفع التقييم من $10M لـ $30M",
+            "correct": true
+          },
+          {
+            "id": "c",
+            "text_darija": "تخلص ديون شركة ثانية خاسرة",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "بالضبط! فالمعادلة الرابحة، فلوس المستثمر كتتحول لماكينة CAC ترفع قيمة حصتك أضعاف."
+      },
+      "ink_image_file": "./videos/D_Np8NOkkXA/ink/ink_beat_09.jpg"
+    },
+    {
+      "id": "beat_10",
+      "index": 10,
+      "start_sec": 692.2,
+      "end_sec": 838.0,
+      "label_darija": "الجولة 2: $3M كاش كتخلق $90M قيمة إضافية",
+      "kicker_en": "LEVEL 3A · ROUND 2 ($120M EV)",
+      "accent": "#F97316",
+      "chapter_title_darija": "الفصل 3: التكبير برأسمال المستثمرين (VC)",
+      "scene_image_file": "./videos/D_Np8NOkkXA/scenes/scene_beat_10.jpg",
+      "scene_svg_fallback_id": "generic_metric",
+      "scene_caption_darija": "بيع 10% من $30M كيعطيك $3M؛ بـ 30:1 كترفع EV بـ $90M إضافية وتوصل $120M.",
+      "key_metric": {
+        "left_val": "+$90M EV",
+        "left_label": "من $3M كاش × 30:1",
+        "right_val": "$120M EV",
+        "right_label": "إجمالي التقييم الجديد"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 700.0,
+          "tag": "11:40",
+          "text_darija": "كتعاود تبيع 10% من $30M وكتدخل $3M كاش فخزينة الشركة."
+        },
+        {
+          "reveal_sec": 738.0,
+          "tag": "12:18",
+          "text_darija": "ملي كتحط $3M بـ CAC:EV = 30:1، كتزيد $90M لـ $30M = $120M قيمة إجمالية."
+        },
+        {
+          "reveal_sec": 798.0,
+          "tag": "13:18",
+          "text_darija": "الثروة الصافية ديالك كتنفجر (من $27M لـ $97M = +$70M) وحتى لمنصة Skool كتجذب المجتمعات تلقائياً."
+        }
+      ],
+      "quiz": {
+        "id": "q10_vc_round2_math",
+        "prompt_darija": "فالجولة الثانية، ملي دخلتي $3M كاش بمعادلة 30:1 وزدتيها على شركة كتسوى $30M، شحال ولات EV الجديدة؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "$33M فقط",
+            "correct": false
+          },
+          {
+            "id": "b",
+            "text_darija": "$120M ($30M الأصلية + $90M قيمة مضافة)",
+            "correct": true
+          },
+          {
+            "id": "c",
+            "text_darija": "$15M حيت قسمتي الحصة على جوج",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "هادي هي رياضيات الـ Venture: $3M × 30 = $90M جديدة فوق $30M = $120M EV."
+      },
+      "ink_image_file": "./videos/D_Np8NOkkXA/ink/ink_beat_10.jpg"
+    },
+    {
+      "id": "beat_11",
+      "index": 11,
+      "start_sec": 838.0,
+      "end_sec": 962.2,
+      "label_darija": "المستوى 3B: الـ Bootstrap بحال Raising Cane's",
+      "kicker_en": "LEVEL 3B · BOOTSTRAPPING WITH 100% OWNERSHIP",
+      "accent": "#00F0FF",
+      "chapter_title_darija": "الفصل 4: الـ Bootstrapping (بلا مستثمرين)",
+      "scene_image_file": "./videos/D_Np8NOkkXA/scenes/scene_beat_11.jpg",
+      "scene_svg_fallback_id": "generic_comparison",
+      "scene_caption_darija": "ماشي ضروري VC: أغلب شركات هرموزي bootstrapped، ومؤسس Raising Cane's وصل deca-billionaire وهو مالك كلشي.",
+      "key_metric": {
+        "left_val": "100%",
+        "left_label": "ملكية بلا تخفيف حصص",
+        "right_val": "$100 → $90",
+        "right_label": "CAC كيرجع ربح EBITDA"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 846.0,
+          "tag": "14:06",
+          "text_darija": "هرموزي كيقول: أنا فان كبير ديال الـ Bootstrap — أغلب شركاتي بنيتهم بفلوسي ما عدا Skool."
+        },
+        {
+          "reveal_sec": 896.0,
+          "tag": "14:56",
+          "text_darija": "الدليل: Todd Graves مؤسس Raising Cane's ولا أكثر من deca-billionaire وهو مالك الفروع كاملين."
+        },
+        {
+          "reveal_sec": 942.0,
+          "tag": "15:42",
+          "text_darija": "إلى خرجتي أرباحك وبقيتي ذكي فالضرائب، كتلقى عندك مثلاً $2M كاش صافي تقدر تلعب بها."
+        }
+      ],
+      "quiz": {
+        "id": "q11_bootstrap_proof",
+        "prompt_darija": "علاش هرموزي عطى مثال Todd Graves (Raising Cane's)؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "باش يثبت بلي تقدر تولي deca-billionaire بالـ Bootstrap وملكية كاملة بلا ما تبيع للمستثمرين",
+            "correct": true
+          },
+          {
+            "id": "b",
+            "text_darija": "حيت المطاعم كتبيع أسهمها ضروري في أول أسبوع",
+            "correct": false
+          },
+          {
+            "id": "c",
+            "text_darija": "باش يقول بلي Skool هي الشركة الوحيدة اللي كتقدر تربح",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "بالضبط! الـ VC ماشي شرط — إلى عندك PRV قوية وكتتحكم فالكاش، الـ Bootstrap كيخليك تملك 100%."
+      },
+      "ink_image_file": "./videos/D_Np8NOkkXA/ink/ink_beat_11.jpg"
+    },
+    {
+      "id": "beat_12",
+      "index": 12,
+      "start_sec": 962.2,
+      "end_sec": 1072.0,
+      "label_darija": "الـ $2M فالـ S&P ولا ترجعها لشركتك؟",
+      "kicker_en": "LEVEL 3B · REINVESTING CASH ($14.4M PLAY)",
+      "accent": "#FFD546",
+      "chapter_title_darija": "الفصل 4: الـ Bootstrapping (بلا مستثمرين)",
+      "scene_image_file": "./videos/D_Np8NOkkXA/scenes/scene_beat_12.jpg",
+      "scene_svg_fallback_id": "generic_system",
+      "scene_caption_darija": "بدل ما تحط $2M فالعقار أو S&P، إعادة الاستثمار داخل C-Corp كترجع +$1.8M ربح و$14.4M ثروة معفية.",
+      "key_metric": {
+        "left_val": "$2M → $1.8M",
+        "left_label": "ربح سنوي إضافي",
+        "right_val": "$14.4M",
+        "right_label": "قيمة مضافة بلا ضريبة دخل"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 970.0,
+          "tag": "16:10",
+          "text_darija": "إلى خرجتي $3M كربح، كتخلص ضرائب (فـ C-Corp مثلاً 20% = كتبقى $2.4M تقدر تعاود تستثمرها)."
+        },
+        {
+          "reveal_sec": 1018.0,
+          "tag": "16:58",
+          "text_darija": "ملي كترد $2M لداخل شركتك بدل S&P، كتجيب لك +$1.8M ربح جديد فوق $3M اللي كانت."
+        },
+        {
+          "reveal_sec": 1058.0,
+          "tag": "17:38",
+          "text_darija": "هاكاك كتخلق لراسك $14.4M فقيمة الشركة — هادي هي لعبة الـ Mega Wealth ديال صح."
+        }
+      ],
+      "quiz": {
+        "id": "q12_reinvest_vs_sp500",
+        "prompt_darija": "ملي كيكون عندك بيزنيس كيجيب $90 ربح على كل $100 CAC، علاش إعادة الاستثمار أحسن من S&P؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "حيت S&P ممنوع على أصحاب الشركات الخاصة",
+            "correct": false
+          },
+          {
+            "id": "b",
+            "text_darija": "حيت نفس $2M داخل الشركة كتعطي +$1.8M ربح إضافي وكتضاعف قيمة الشركة لـ $14.4M",
+            "correct": true
+          },
+          {
+            "id": "c",
+            "text_darija": "حيت الفلوس فالبنك كتزيد بـ 100% كل شهر أوتوماتيكياً",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "10/10! أحسن استثمار هو ماكينة أنت كتتحكم فيها والعائد ديالها أعلى بكتير من السوق العادي."
+      },
+      "ink_image_file": "./videos/D_Np8NOkkXA/ink/ink_beat_12.jpg"
+    },
+    {
+      "id": "beat_13",
+      "index": 13,
+      "start_sec": 1072.0,
+      "end_sec": 1203.7,
+      "label_darija": "الواقع الصعيب: حارب ارتفاع CAC بالـ Scale",
+      "kicker_en": "PROTECT GROWTH · LOW OPERATIONAL DRAG",
+      "accent": "#F43F5E",
+      "chapter_title_darija": "الفصل 5: حماية النمو وتخفيض CAC",
+      "scene_image_file": "./videos/D_Np8NOkkXA/scenes/scene_beat_13.jpg",
+      "scene_svg_fallback_id": "generic_funnel",
+      "scene_caption_darija": "الغنى فالورق ساهل، الواقع هو CAC كيطلع — خاصك موديلات بـ Low Operational Drag بحال Netflix وCrossFit.",
+      "key_metric": {
+        "left_val": "Tiny CAC",
+        "left_label": "السلاح الأول فالـ Scale",
+        "right_val": "1 → 10,000",
+        "right_label": "مثال CrossFit بنفس التكلفة"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 1082.0,
+          "tag": "18:02",
+          "text_darija": "الواقع: سهل تصنع الملايين فوق الورقة، ولكن فالميدان الـ CAC كيطلع مع الوقت."
+        },
+        {
+          "reveal_sec": 1140.0,
+          "tag": "19:00",
+          "text_darija": "خاصك بيزنيس عندو Low Operational Drag — يعني كتدخل كليان جداد بلا ما تفرقع التكاليف."
+        },
+        {
+          "reveal_sec": 1188.0,
+          "tag": "19:48",
+          "text_darija": "نماذج الـ Access: بحال Netflix ولا CrossFit (من 1 لـ 10,000 قاعة كتخلص نفس الموديل)."
+        }
+      ],
+      "quiz": {
+        "id": "q13_operational_drag",
+        "prompt_darija": "شنو كيعني «Low Operational Drag» فأمثلة Netflix وCrossFit؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "القدرة تخدم 10,000 كليان جديد بلا ما تضاعف نفس التعب والتكاليف مع كل واحد",
+            "correct": true
+          },
+          {
+            "id": "b",
+            "text_darija": "تخدم بلا أنترنت وبلا حواسيب نهائياً",
+            "correct": false
+          },
+          {
+            "id": "c",
+            "text_darija": "تزيد ثمن المنتج كل نهار حتى يمشيو الكليان",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "تماماً! باش تحمي المعادلة ملي كتكبر، خاص التوسع يكون خفيف وما يخنقش الشركة."
+      },
+      "ink_image_file": "./videos/D_Np8NOkkXA/ink/ink_beat_13.jpg"
+    },
+    {
+      "id": "beat_14",
+      "index": 14,
+      "start_sec": 1203.7,
+      "end_sec": 1360.1,
+      "label_darija": "3 ماكينات كتتوسع بلا مجهود: Media وCode وMarket",
+      "kicker_en": "PROTECT GROWTH · MEDIA / SOFTWARE / MARKETPLACES",
+      "accent": "#22C55E",
+      "chapter_title_darija": "الفصل 5: حماية النمو وتخفيض CAC",
+      "scene_image_file": "./videos/D_Np8NOkkXA/scenes/scene_beat_14.jpg",
+      "scene_svg_fallback_id": "generic_system",
+      "scene_caption_darija": "الميديا (Joe Rogan)، السوفتوير (كود يتكتب مرة ويتباع لألف)، والـ Marketplaces (Airbnb/Uber/Meta) كتتضاعف بلا تعب مزدوج.",
+      "key_metric": {
+        "left_val": "1K → 10K",
+        "left_label": "نفس البودكاست أغلى إشهار",
+        "right_val": "Code × ∞",
+        "right_label": "تكتب مرة · تبيع لألف"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 1212.0,
+          "tag": "20:12",
+          "text_darija": "Media: Joe Rogan كيبيع إشهار لـ 1,000 مستمع أو 10,000 بنفس التسجيل — غير الثمن اللي كيطلع."
+        },
+        {
+          "reveal_sec": 1280.0,
+          "tag": "21:20",
+          "text_darija": "Software: مبرمج كيكتب الكود مرة وحدة ويقدر يبيعو لشخص واحد ولا لـ 1,000 بنفس الطريقة."
+        },
+        {
+          "reveal_sec": 1330.0,
+          "tag": "22:10",
+          "text_darija": "Marketplaces: بحال Airbnb وUber وMeta — الكليان كيجيب الكليان والمنصة كتكبر بالاحتفاظ."
+        }
+      ],
+      "quiz": {
+        "id": "q14_scalable_models",
+        "prompt_darija": "شنو العامل المشترك بين الميديا (Joe Rogan) والسوفتوير والـ Marketplaces (Airbnb/Uber)؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "كلهم كيحتاجو مصانع كبيرة وشاحنات توصيل فكل مدينة",
+            "correct": false
+          },
+          {
+            "id": "b",
+            "text_darija": "نفس الأصل (تسجيل/كود/منصة) كيخدم 10x أكثر كليان بلا ما تعاود تبني كلشي من الأول",
+            "correct": true
+          },
+          {
+            "id": "c",
+            "text_darija": "كلهم خدامين بلا كليان متكررين",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "نادي! ملي التكلفة الهامشية قريبة للصفر، كل كليان جديد كيعلي الهامش أكثر."
+      },
+      "ink_image_file": "./videos/D_Np8NOkkXA/ink/ink_beat_14.jpg"
+    },
+    {
+      "id": "beat_15",
+      "index": 15,
+      "start_sec": 1360.1,
+      "end_sec": 1455.0,
+      "label_darija": "الصفقة الزوينة + Brand = مال لا نهائي",
+      "kicker_en": "FINALE · GOOD DEAL + BRAND MOAT",
+      "accent": "#A855F7",
+      "chapter_title_darija": "الفصل 5: حماية النمو وتخفيض CAC",
+      "scene_image_file": "./videos/D_Np8NOkkXA/scenes/scene_beat_15.jpg",
+      "scene_svg_fallback_id": "generic_timeline",
+      "scene_caption_darija": "إلى كانت عندك صفقة حقيقية واقتصاديات مضبوطة + Brand تنزل CAC، الفلوس كتجيك وحدها والثروة كتولي حتمية.",
+      "key_metric": {
+        "left_val": "Good Deal",
+        "left_label": "شيك كبير مقابل حصة صغيرة",
+        "right_val": "Brand Moat",
+        "right_label": "كيطيّح CAC أوتوماتيكياً"
+      },
+      "progressive_notes": [
+        {
+          "reveal_sec": 1368.0,
+          "tag": "22:48",
+          "text_darija": "إلى عندك صفقة قوية (Good Deal)، عندك ولوج لفلوس لا نهائية — المشكل ماشي قلة المستثمرين."
+        },
+        {
+          "reveal_sec": 1405.0,
+          "tag": "23:25",
+          "text_darija": "إلى جايب «فكرة ممكن تنجح»، المستثمر غياخد حصة كبيرة بشيك صغير؛ صلح الاقتصاديات اللول!"
+        },
+        {
+          "reveal_sec": 1438.0,
+          "tag": "23:58",
+          "text_darija": "الخلاصة: PRV + معادلة التقييم + Brand والمحتوى اللي ينزلو CAC = الثروة كتولي حتمية."
+        }
+      ],
+      "quiz": {
+        "id": "q15_good_deal_and_brand",
+        "prompt_darija": "ملي كتقول «ما لقيتش مستثمرين»، شنو التشخيص الصريح ديال هرموزي؟",
+        "options": [
+          {
+            "id": "a",
+            "text_darija": "ما كايناش فلوس فالعالم للمشاريع الجديدة",
+            "correct": false
+          },
+          {
+            "id": "b",
+            "text_darija": "المشكل ماشي فالمستثمرين — صلح الـ economics والاحتفاظ ودير Deal قوي وBrand يطيّح CAC",
+            "correct": true
+          },
+          {
+            "id": "c",
+            "text_darija": "خاصك تعطي 90% من الشركة مقابل فكرة غير مجربة",
+            "correct": false
+          }
+        ],
+        "explanation_darija": "10/10! ملي كتجمع PRV + معادلة CAC→EV + Brand كيخفض تكلفة الكليان، الغنى كيولي مسألة وقت."
+      },
+      "ink_image_file": "./videos/D_Np8NOkkXA/ink/ink_beat_15.jpg"
+    }
+  ]
+}
